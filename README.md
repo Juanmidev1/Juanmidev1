@@ -65,6 +65,18 @@ Single-binary Rust CLI & MCP server that packs local or remote repositories into
 
 ---
 
+### [inodetree](https://github.com/Juanmidev1/inodetree) - Fast Linux Disk Space Analyzer
+WizTree-inspired disk usage analyzer with a native GUI that shows one scan as a size-sorted directory tree, a per-extension breakdown and an interactive treemap.
+
+- **Parallel scanner:** Multi-threaded walker built on `getdents64` + `statx` that keeps results in a compact arena, stays on one filesystem and counts hard links once, so totals match `du`.
+- **Explore & clean up:** Squarified treemap with drill-down zoom, glob search, and move to Trash or permanent delete with instant updates, no rescan needed.
+- **Native & scriptable:** Runs on Wayland and X11, offers a `--headless` text report, ships `.rpm` packages and tarballs for x86_64 and aarch64, and has a community macOS port.
+
+`Rust` · `egui` · `rayon` · `statx` · `Linux`  
+[![View repository](https://img.shields.io/badge/View%20repository-inodetree-8ed1ff?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1221)](https://github.com/Juanmidev1/inodetree)
+
+---
+
 ### [mcp-jail](https://github.com/Juanmidev1/mcp-jail) - Rootless Kernel Sandbox & Syscall Auditor for MCP
 Wraps any `stdio` MCP server in **Landlock LSM** and **`seccomp` user notifications** (no root, no containers) and tags every blocked syscall with the JSON-RPC tool call that triggered it.
 
@@ -97,17 +109,6 @@ Stateless Model Context Protocol server that lets AI assistants explore TypeScri
 
 `TypeScript` · `Node.js` · `ts-morph` · `Vitest` · `MCP SDK`  
 [![View repository](https://img.shields.io/badge/View%20repository-synapse--code--mcp-8ed1ff?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1221)](https://github.com/Juanmidev1/synapse-code-mcp)
-
----
-
-### [net-watch](https://github.com/Juanmidev1/net-watch) — Zero-Dependency Linux Packet Analyzer
-Real-time terminal network monitor built directly on raw Linux sockets (`AF_PACKET`) and manual byte-level header parsing — no `libpcap`, no Scapy.
-
-- **From-scratch protocol stack:** Decodes Ethernet, ARP, IPv4, TCP, UDP, and ICMP headers manually via `struct`, tracking live throughput, active connections, and per-protocol traffic breakdown.
-- **Concurrent pipeline:** Three-thread architecture (capture → processor → Rich TUI) with non-blocking DNS TTL cache and a custom Wireshark-compatible PCAP writer.
-
-`Python` · `Raw Sockets (AF_PACKET)` · `Rich TUI` · `Linux`  
-[![View repository](https://img.shields.io/badge/View%20repository-net--watch-8ed1ff?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1221)](https://github.com/Juanmidev1/net-watch)
 
 ---
 
